@@ -14,7 +14,7 @@ async def cmd_orders(message: Message):
         await message.answer("⛔ هذا الأمر مخصص لصاحب المتجر فقط.")
         return
 
-    orders = get_orders()[:5]
+    orders = get_orders()[:10]
     if not orders:
         await message.answer("📭 لا توجد طلبات محفوظة حالياً.")
         return
